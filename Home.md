@@ -1,13 +1,21 @@
-Welcome to the assignment01 wiki!
+# 
+***
+# Welcome to the assignment01 wiki!
 
 
-Group Name: TBD
+**Group Name**: TBD
 
-Group Members: 
-BSEF20A002(Ali Raza)
+**Group Members:**
 
-BSEF20A028(Omar Majeed)
+1. BSEF20A002(Ali Raza)
+2. BSEF20A028(Omar Majeed)
+3. BSEF20A038(Omeir Mujtaba)
 
-BSEF20A038(Omeir Mujtaba)
 
+***
 
+***
+
+***
+
+***
