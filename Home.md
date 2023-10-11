@@ -1,11 +1,11 @@
 # 
 ***
-# Welcome to the assignment01 wiki!
+# Welcome to the assignment 01 wiki!
 
 
 **Subject**: Software Re-engineering
 
-**Group Name**: TBD
+**Group Name**: The Re-Engineers
 
 **Group Members:**
 
